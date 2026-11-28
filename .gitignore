@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.blend1
+# saídas de trabalho (modelos/texturas gerados)
+*/01_foto/
+*/02_gerado/
+*/03_roblox/
+*/04_textura/
+*/05_preview/
